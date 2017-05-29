@@ -23,3 +23,23 @@
 
 
 ### Fragment ViewPager 만들기
+
+***component***
+
+* [ViewPagerActivity.java]
+()
+
+    ViewPager 를 가지고 있는 activity 이다. 여기에 fragment 들을 추가해서 fragment ViewPager 를 만들 것 이다.
+
+* [activity_viewpager.xml]
+()
+
+    ViewPagerActivity 의 layout 이다 TabLayout 과 ViewPager로 이루어져 있다.
+
+
+* [ViewPagerAdapter]
+()
+
+    
+
+### MVP pattern 익히기
