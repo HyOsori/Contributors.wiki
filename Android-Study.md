@@ -1,5 +1,7 @@
 # Android Study
 
+ref: https://github.com/JunsuLime/AndroidStudy
+
 ### index
 
 * 1주차: CustomDialog 만들기
