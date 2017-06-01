@@ -10,7 +10,7 @@ ref: https://github.com/JunsuLime/AndroidStudy
 ### CustomDialog 만들기
 
 ***component***
-* [CustomDialogActivity.java](https://github.com/JunsuLime/AndroidStudy/blob/master/app/src/main/java/org/osori/androidstudy/activities/CustomDialogActivity.java)
+* [CustomDialogActivity.java](https://github.com/JunsuLime/AndroidStudy/blob/master/app/src/main/java/org/osori/androidstudy/week1/CustomDialogActivity.java)
 
     CustomDialog 를 띄울 Button과 실제 dialog 에 띄워질 내용을 다룬다.
 
