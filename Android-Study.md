@@ -7,7 +7,7 @@ ref: https://github.com/JunsuLime/AndroidStudy
 * 1주차: CustomDialog 만들기
 * 2주차: Fragment ViewPager 만들기
 
-### CustomDialog 만들기
+## CustomDialog 만들기
 
 ***component***
 * [CustomDialogActivity.java](https://github.com/JunsuLime/AndroidStudy/blob/master/app/src/main/java/org/osori/androidstudy/week1/CustomDialogActivity.java)
@@ -24,7 +24,7 @@ ref: https://github.com/JunsuLime/AndroidStudy
     Customize 할 dialog layout
 
 
-### Fragment ViewPager 만들기
+## Fragment ViewPager 만들기
 
 ***component***
 
@@ -52,4 +52,27 @@ ref: https://github.com/JunsuLime/AndroidStudy
 * 2번째, 3번째 fragment 들 또한 1번째와 마찬가지로 별게 없기 때문에 생략한다.
 
 
-### MVP pattern 익히기
+## MVP pattern 익히기
+
+***component***
+
+* [Cat.java](https://github.com/JunsuLime/AndroidStudy/blob/master/app/src/main/java/org/osori/androidstudy/week3/Cat.java)
+
+    Cat model 이 정의 되어있는 class 이다.
+
+* [CatContract.java](https://github.com/JunsuLime/AndroidStudy/blob/master/app/src/main/java/org/osori/androidstudy/week3/CatContract.java)
+
+    해당 app 의 view 와 presenter 가 정의되어있는 class 이다. view interface 에는 실제 화면에서 갱신되는 일들이 정의되어있고, presenter interface 에는 user 의 action 을 notify 해줄 일들이 정의되어있다.
+
+* [CatActivity.java](https://github.com/JunsuLime/AndroidStudy/blob/master/app/src/main/java/org/osori/androidstudy/week3/CatActivity.java)
+
+    Android 에서는 Activity 자체가 View 의 역할을 한다. 따라서 Activity 는 Contract 에서 정의된 View interface 를 상속받는다.
+    
+
+* [CatPresenter.java](https://github.com/JunsuLime/AndroidStudy/blob/master/app/src/main/java/org/osori/androidstudy/week3/CatPresenter.java)
+
+    Cat Presenter 는 Contract 에서 정의된 Presenter interface 를 상속 받는다. user 의 action으로 인해 들어온 notify 들에 대해서 적절한 model 갱신 및 view update 작업을 실행한다.
+
+* [activity_cat.xml](https://github.com/JunsuLime/AndroidStudy/blob/master/app/src/main/res/layout/activity_cat.xml)
+
+    해당 activity 의 layout 이다. 고양이의 hp, name, 고양이 image, 그리고 button 2개로 구성되어있다.
