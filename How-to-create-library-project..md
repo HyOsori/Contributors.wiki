@@ -62,3 +62,7 @@ dependencies {
 At yourlibrarymodule, write your own library module name. Then you can use your library at your application module.
 
 ***Do it!***
+
+## 3. How to upload your library on JitPack
+
+http://thdev.tech/androiddev/2016/09/14/Android-AAR-Publish-Jit.html
