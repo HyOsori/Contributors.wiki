@@ -2,8 +2,8 @@
 
 ### index
 
-* 1주차: CustomDialog 만들기
-* 2주차: Fragment ViewPager 만들기
+* CustomDialog 만들기
+* Fragment ViewPager 만들기
 
 ## CustomDialog 만들기
 
