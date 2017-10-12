@@ -6,7 +6,7 @@
 * Fragment ViewPager
 * MVP pattern
 
-## CustomDialog
+# CustomDialog
 
 ***component***
 * [CustomDialogActivity.java](https://github.com/JunsuLime/AndroidStudy/blob/master/app/src/main/java/org/osori/androidstudy/week1/CustomDialogActivity.java)
@@ -23,7 +23,7 @@
     Customize 할 dialog layout
 
 
-## Fragment ViewPager
+# Fragment ViewPager
 
 ***component***
 
@@ -51,7 +51,7 @@
 * 2번째, 3번째 fragment 들 또한 1번째와 마찬가지로 별게 없기 때문에 생략한다.
 
 
-## MVP pattern
+# MVP pattern
 
 ***component***
 
