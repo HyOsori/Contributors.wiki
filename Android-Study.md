@@ -5,6 +5,7 @@
 * CustomDialog
 * Fragment ViewPager
 * MVP pattern
+* About Context ...
 
 # CustomDialog
 
@@ -75,3 +76,7 @@
 * [activity_cat.xml](https://github.com/JunsuLime/AndroidStudy/blob/master/app/src/main/res/layout/activity_cat.xml)
 
     해당 activity 의 layout 이다. 고양이의 hp, name, 고양이 image, 그리고 button 2개로 구성되어있다.
+
+# About Context
+
+TODO: ...
