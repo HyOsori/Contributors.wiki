@@ -2,12 +2,13 @@
 
 ### index
 
-* CustomDialog
-* Fragment ViewPager
-* MVP pattern
-* About Context ...
+* <a href="#custom_dialog">CustomDialog</a>
+* <a href="#fragment_viewpager">Fragment ViewPager</a>
+* <a href="#mvp_pattern">MVP pattern</a>
+* <a href="#shortcut">Shortcut Key of Android studio</a>
+* <a href="#about_context">About Context</a>
 
-# CustomDialog
+# <a name="custom_dialog">CustomDialog</a>
 
 ***component***
 * [CustomDialogActivity.java](https://github.com/JunsuLime/AndroidStudy/blob/master/app/src/main/java/org/osori/androidstudy/week1/CustomDialogActivity.java)
@@ -24,7 +25,7 @@
     Customize 할 dialog layout
 
 
-# Fragment ViewPager
+# <a name="fragment_viewpager">Fragment ViewPager</a>
 
 ***component***
 
@@ -52,7 +53,7 @@
 * 2번째, 3번째 fragment 들 또한 1번째와 마찬가지로 별게 없기 때문에 생략한다.
 
 
-# MVP pattern
+# <a name="mvp_pattern">MVP pattern</a>
 
 ***component***
 
@@ -77,6 +78,23 @@
 
     해당 activity 의 layout 이다. 고양이의 hp, name, 고양이 image, 그리고 button 2개로 구성되어있다.
 
-# About Context
+# <a name="shortcut">Shortcut Key of Android Studio</a>
+
+|number|Shortcut key|description|pic| 
+|:--- |:----|:----:|:----:|
+|1| Shift + F10 |" project run "||
+|2| Ctrl + F9 |" project build "||
+|3| Ctrl + D | " Duplicate current line or selected blocks "||
+|4| Ctrl + Y | " Delete current line or seleted blocks "||
+|5| Alt + Shift + up / down | " Move current line to up / down "||
+|6| Ctrl + Alt + L | " Reformat Code"||
+|7| Shift + F6 | " Rename variable of method "||
+|8| Ctrl + G | " Go to line"||
+|9| Alt + Enter | " Quick fix "||
+|10| Ctrl + / | " comment / uncomment "||
+|11| Ctrl + Shift + A | " find action "||
+
+
+# <a name="about_context">About Context</a>
 
 TODO: ...
