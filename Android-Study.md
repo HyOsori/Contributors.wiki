@@ -88,7 +88,7 @@
 |4| Ctrl + Y | " Delete current line or seleted blocks "||
 |5| Alt + Shift + up / down | " Move current line to up / down "||
 |6| Ctrl + Alt + L | " Reformat Code"||
-|7| Shift + F6 | " Rename variable of method "||
+|7| Shift + F6 | " Rename variable or method "|<img src="https://user-images.githubusercontent.com/26712130/31594974-5bfbde92-b273-11e7-9994-6c8289dd06cb.png" width=300/>|
 |8| Ctrl + G | " Go to line"||
 |9| Alt + Enter | " Quick fix "||
 |10| Ctrl + / | " comment / uncomment "||
