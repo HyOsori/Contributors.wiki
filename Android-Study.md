@@ -80,20 +80,24 @@
 
 # <a name="shortcut">Shortcut Key of Android Studio</a>
 
-|number|Shortcut key|description|pic| 
-|:--- |:----|:----:|:----:|
-|1| Shift + F10 |" project run "||
-|2| Ctrl + F9 |" project build "||
-|3| Ctrl + D | " Duplicate current line or selected blocks "||
-|4| Ctrl + Y | " Delete current line or seleted blocks "||
-|5| Alt + Shift + up / down | " Move current line to up / down "||
-|6| Ctrl + Alt + L | " Reformat Code"||
-|7| Shift + F6 | " Rename variable or method "|<img src="https://user-images.githubusercontent.com/26712130/31594974-5bfbde92-b273-11e7-9994-6c8289dd06cb.png" width=300/>|
-|8| Ctrl + G | " Go to line"||
-|9| Alt + Enter | " Quick fix "||
-|10| Ctrl + / | " comment / uncomment "||
-|11| Ctrl + Shift + A | " find action "||
+|<h3>Shortcut key</h3>|<h3>description</h3>|<h3>pic</h3>| 
+|:----|:----:|:----:|
+| ***Shift + F10*** |어플리케이션 실행하기||
+| ***Ctrl + F9*** |프로젝트 빌드||
+| ***Ctrl + D*** |현재 라인이나 선택된 블락 복제하기||
+| ***Ctrl + Y*** |현재 라인이나 선택된 블락 삭제하기||
+| ***Alt + Shift + up / down*** |현재 라인 밑 / 위 로 이동시키기||
+| ***Ctrl + Alt + L*** |Coding convention 에 맞춰 코드 정렬||
+| ***Shift + F6*** |변수, method 이름, 파일 rename||
+| ***Ctrl + G*** |입력한 행, 렬 로 이동하기||
+| ***Alt + Enter*** |Quick fix||
+| ***Ctrl + /*** |comment / uncomment||
+| ***Alt + Insert*** |getter, setter 등 필요한 코드들 자동 생성||
+| ***Ctrl + (Shift) + F*** |검색하기(find). Shift 를 포함하면 프로젝트 내에서 검색, 포함하지 않으면 파일 내에서 검색||
+| ***Ctrl + (Shift) + R*** |치환(replace). Shift 는 find 에서와 같은 역할을 한다.||
+| ***Ctrl + SpaceBar*** |자동완성||
 
+<img src="https://user-images.githubusercontent.com/26712130/31594974-5bfbde92-b273-11e7-9994-6c8289dd06cb.png" width=300/>
 
 # <a name="about_context">About Context</a>
 
