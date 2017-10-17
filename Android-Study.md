@@ -99,4 +99,36 @@
 
 # <a name="about_context">About Context</a>
 
-TODO: ...
+* [WhatIsContextActivity](https://github.com/JunsuLime/AndroidStudy/blob/master/app/src/main/java/org/osori/androidstudy/week7/WhatIsContextActivity.java)
+
+    Context 가 무엇인지 예제가 짜여진 Activity 이다.
+
+* [activity_what_is_context.xml](https://github.com/JunsuLime/AndroidStudy/blob/master/app/src/main/res/layout/activity_what_is_context.xml)
+
+    WhatIsContextActivity 의 layout 이다.
+
+* **Context**
+
+    Application 환경에 관한 정보를 접근하기 위해 필요한 interface 이다.
+
+    Context 로 할 수 있는 일은
+
+    1. **Start activity**
+    2) **Bind service, Start service**
+    3) **Send broadcast, Receive broadcast**
+    4) **LayoutInflate**
+    5) **Get device system service**
+    6) **Access on device storage**
+    7) **Get resource (drawable, string, color)**
+
+    등이 있다.
+
+* Deeper ...
+
+    Context, ContextWrapper, ContextImpl
+
+    Context 는 최 상단 abstract class 이며 ContextWrapper 는 이를 상속 받은 객체이다.
+
+    ContextImpl 는 실제 Context 의 implementation 이 정의 되어 있으며, ContextWrapper 안에 wrapping 되어있다.
+
+    ContextImpl 는 각 component 별로 존재한다. ApplicationContext 는 singletone 이며 항상 동일한 instance 반환
