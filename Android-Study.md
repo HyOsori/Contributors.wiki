@@ -88,7 +88,7 @@
 | ***Ctrl + Y*** |현재 라인이나 선택된 블락 삭제하기||
 | ***Alt + Shift + up / down*** |현재 라인 밑 / 위 로 이동시키기||
 | ***Ctrl + Alt + L*** |Coding convention 에 맞춰 코드 정렬||
-| ***Shift + F6*** |변수, method 이름, 파일 rename||
+| ***Shift + F6*** |변수, method 이름, 파일 rename|<img src="https://user-images.githubusercontent.com/26712130/31594974-5bfbde92-b273-11e7-9994-6c8289dd06cb.png" width=300/>|
 | ***Ctrl + G*** |입력한 행, 렬 로 이동하기||
 | ***Alt + Enter*** |Quick fix||
 | ***Ctrl + /*** |comment / uncomment||
@@ -96,8 +96,6 @@
 | ***Ctrl + (Shift) + F*** |검색하기(find). Shift 를 포함하면 프로젝트 내에서 검색, 포함하지 않으면 파일 내에서 검색||
 | ***Ctrl + (Shift) + R*** |치환(replace). Shift 는 find 에서와 같은 역할을 한다.||
 | ***Ctrl + SpaceBar*** |자동완성||
-
-<img src="https://user-images.githubusercontent.com/26712130/31594974-5bfbde92-b273-11e7-9994-6c8289dd06cb.png" width=300/>
 
 # <a name="about_context">About Context</a>
 
