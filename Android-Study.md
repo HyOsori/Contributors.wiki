@@ -7,6 +7,7 @@
 * <a href="#mvp_pattern">MVP pattern</a>
 * <a href="#shortcut">Shortcut Key of Android studio</a>
 * <a href="#about_context">About Context</a>
+* <a href="#butter_knife">View binding library, Butter Knife</a>
 
 # <a name="custom_dialog">CustomDialog</a>
 
@@ -99,7 +100,7 @@
 
 # <a name="about_context">About Context</a>
 
-* [WhatIsContextActivity](https://github.com/JunsuLime/AndroidStudy/blob/master/app/src/main/java/org/osori/androidstudy/week7/WhatIsContextActivity.java)
+* [WhatIsContextActivity.java](https://github.com/JunsuLime/AndroidStudy/blob/master/app/src/main/java/org/osori/androidstudy/week7/WhatIsContextActivity.java)
 
     Context 가 무엇인지 예제가 짜여진 Activity 이다.
 
@@ -132,3 +133,23 @@
     ContextImpl 는 실제 Context 의 implementation 이 정의 되어 있으며, ContextWrapper 안에 wrapping 되어있다.
 
     ContextImpl 는 각 component 별로 존재한다. ApplicationContext 는 singletone 이며 항상 동일한 instance 반환
+
+# <a name="butter_knife">View binding library, Butter Knife</a>
+
+* [ButterKnifeActivity.java](https://github.com/JunsuLime/AndroidStudy/blob/master/app/src/main/java/org/osori/androidstudy/week8/ButterKnifeActivity.java)
+
+    ButterKnife library 를 activity 에서 어떻게 적용하는 지를 알려주는 예제이다.
+
+* [SampleAdapter.java](https://github.com/JunsuLime/AndroidStudy/blob/master/app/src/main/java/org/osori/androidstudy/week8/SampleAdapter.java)
+
+    ButterKnife library 를 recyclerView Adapter 에서 어떻게 적용하는 지를 알려주는 예제이다.
+
+* [activity_butter_knife.xml](https://github.com/JunsuLime/AndroidStudy/blob/master/app/src/main/res/layout/activity_butter_knife.xml)
+
+    ButterKnife Activity 의 layout 이다.
+
+* [item_butter_test.xml](https://github.com/JunsuLime/AndroidStudy/blob/master/app/src/main/res/layout/item_butter_test.xml)
+
+    ButterKnife RecyclerView 의 item 이다.
+
+
