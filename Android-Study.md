@@ -167,7 +167,7 @@
 
     AbstractSwipeableItemViewHolder를 상속하고 있는 ViewHolder를 어떻게 이용하는지 알려주는 예제이다.
 
-* [swipe_example.xml(https://github.com/Wanjuuuuu/AndroidStudy_2017_2/blob/master/app/src/main/res/layout/swipe_example.xml)
+* [swipe_example.xml](https://github.com/Wanjuuuuu/AndroidStudy_2017_2/blob/master/app/src/main/res/layout/swipe_example.xml)
 
     Recycle할 view를 contain하는 layout이다.
 
