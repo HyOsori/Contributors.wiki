@@ -155,27 +155,22 @@
 
 # <a name="Advanced RecyclerView">Customized RecyclerView Library, Advanced RecyclerView</a>
 
-* [SwipeViewAcitivity.java]
-(https://github.com/Wanjuuuuu/AndroidStudy_2017_2/blob/master/app/src/main/java/com/example/wanjukim/myapplication/week2/SwipeViewAcitivity.java)
+* [SwipeViewAcitivity.java](https://github.com/Wanjuuuuu/AndroidStudy_2017_2/blob/master/app/src/main/java/com/example/wanjukim/myapplication/week2/SwipeViewAcitivity.java)
 
     Advanced RecyclerView Library에서 RecyclerViewSwipeManager와 createWrappedAdapter를 어떻게 이용하는지 알려주는 예제이다.
 
-* [SwipeViewAdapter.java]
-(https://github.com/Wanjuuuuu/AndroidStudy_2017_2/blob/master/app/src/main/java/com/example/wanjukim/myapplication/week2/SwipeViewAdapter.java)
+* [SwipeViewAdapter.java](https://github.com/Wanjuuuuu/AndroidStudy_2017_2/blob/master/app/src/main/java/com/example/wanjukim/myapplication/week2/SwipeViewAdapter.java)
 
     RecyclerView.Adapter를 상속하고 있는 SwipeableItemAdapter를 어떻게 이용하는지 알려주는 예제이다.
 
-* [SwipeViewHolder.java]
-(https://github.com/Wanjuuuuu/AndroidStudy_2017_2/blob/master/app/src/main/java/com/example/wanjukim/myapplication/week2/SwipeViewHolder.java)
+* [SwipeViewHolder.java](https://github.com/Wanjuuuuu/AndroidStudy_2017_2/blob/master/app/src/main/java/com/example/wanjukim/myapplication/week2/SwipeViewHolder.java)
 
     AbstractSwipeableItemViewHolder를 상속하고 있는 ViewHolder를 어떻게 이용하는지 알려주는 예제이다.
 
-* [swipe_example.xml]
-(https://github.com/Wanjuuuuu/AndroidStudy_2017_2/blob/master/app/src/main/res/layout/swipe_example.xml)
+* [swipe_example.xml(https://github.com/Wanjuuuuu/AndroidStudy_2017_2/blob/master/app/src/main/res/layout/swipe_example.xml)
 
     Recycle할 view를 contain하는 layout이다.
 
-* [swipe_item_view.xml]
-(https://github.com/Wanjuuuuu/AndroidStudy_2017_2/blob/master/app/src/main/res/layout/swipe_item_view.xml)
+* [swipe_item_view.xml](https://github.com/Wanjuuuuu/AndroidStudy_2017_2/blob/master/app/src/main/res/layout/swipe_item_view.xml)
 
     Recycle의 대상이 되는 layout이다.
