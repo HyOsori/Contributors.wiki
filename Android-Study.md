@@ -9,6 +9,7 @@
 * <a href="#about_context">About Context</a>
 * <a href="#butter_knife">View binding library, Butter Knife</a>
 * <a href="#Advanced_RecyclerView">Customized RecyclerView Library, Advanced RecyclerView</a>
+* <a href="#mobile_database_realm">Mobile Database, Realm</a>
 
 # <a name="custom_dialog">CustomDialog</a>
 
@@ -174,3 +175,41 @@
 * [swipe_item_view.xml](https://github.com/Wanjuuuuu/AndroidStudy_2017_2/blob/master/app/src/main/res/layout/swipe_item_view.xml)
 
     Recycle의 대상이 되는 layout이다.
+
+# <a name="mobile_database_realm">Mobile Database, Realm</a>
+
+* [AndroidApplication.java](https://github.com/JunsuLime/AndroidStudy/blob/master/app/src/main/java/org/osori/androidstudy/AndroidApplication.java)
+
+    Realm 객체 초기화
+
+* [Memo.java](https://github.com/JunsuLime/AndroidStudy/blob/master/app/src/main/java/org/osori/androidstudy/week10/model/Memo.java)
+
+    RealmObject Memo class 정의
+
+* [User.java](https://github.com/JunsuLime/AndroidStudy/blob/master/app/src/main/java/org/osori/androidstudy/week10/model/User.java)
+
+    RealmObject User class 정의
+
+* [MyDBMigration.java](https://github.com/JunsuLime/AndroidStudy/blob/master/app/src/main/java/org/osori/androidstudy/week10/MyDBMigration.java)
+
+    Realm schema update 시 migration 하는 코드
+
+* [RealmTestContract.java](https://github.com/JunsuLime/AndroidStudy/blob/master/app/src/main/java/org/osori/androidstudy/week10/RealmTestContract.java)
+
+    Realm test example 의 Presenter 와 View interface 를 정의한 Contract
+
+* [MemoAdapterContract.java]()
+
+    Realm test example 의 MemoAdapter 의 Model 과 View interface 를 정의한 Contract
+
+* [MemoAdapter.java](https://github.com/JunsuLime/AndroidStudy/blob/master/app/src/main/java/org/osori/androidstudy/week10/MemoAdapter.java)
+
+    Realm test example 이 memo 를 띄워주기 위한 adapter
+
+* [RealmTestActivity.java](https://github.com/JunsuLime/AndroidStudy/blob/master/app/src/main/java/org/osori/androidstudy/week10/RealmTestActivity.java)
+
+    Realm test example 의 activity 코드
+
+* [RealmTestPresenter.java](https://github.com/JunsuLime/AndroidStudy/blob/master/app/src/main/java/org/osori/androidstudy/week10/RealmTestPresenter.java)
+
+    Realm test example 의 Presenter 코드
