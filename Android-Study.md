@@ -8,7 +8,7 @@
 * <a href="#shortcut">Shortcut Key of Android studio</a>
 * <a href="#about_context">About Context</a>
 * <a href="#butter_knife">View binding library, Butter Knife</a>
-* <a href="#Advanced RecyclerView">Customized RecyclerView Library, Advanced RecyclerView</a>
+* <a href="#Advanced_RecyclerView">Customized RecyclerView Library, Advanced RecyclerView</a>
 
 # <a name="custom_dialog">CustomDialog</a>
 
@@ -153,7 +153,7 @@
 
     ButterKnife RecyclerView 의 item 이다.
 
-# <a name="Advanced RecyclerView">Customized RecyclerView Library, Advanced RecyclerView</a>
+# <a name="Advanced_RecyclerView">Customized RecyclerView Library, Advanced RecyclerView</a>
 
 * [SwipeViewAcitivity.java](https://github.com/Wanjuuuuu/AndroidStudy_2017_2/blob/master/app/src/main/java/com/example/wanjukim/myapplication/week2/SwipeViewAcitivity.java)
 
