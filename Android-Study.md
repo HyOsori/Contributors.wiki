@@ -240,22 +240,18 @@
 
 # <a name="notification_push">Notification Push</a>
 
-* [NotificationActivity.java]
-(https://github.com/Wanjuuuuu/AndroidStudy_2017_2/blob/master/app/src/main/java/com/example/wanjukim/myapplication/week4/NotificationActivity.java)
+* [NotificationActivity.java](https://github.com/Wanjuuuuu/AndroidStudy_2017_2/blob/master/app/src/main/java/com/example/wanjukim/myapplication/week4/NotificationActivity.java)
 
    NotificationCompat.Builder와 NotificationManager를 사용하여 Notification Push를 생성하기 위한 Activity 코드
 
-* [NotificationResultActivity.java]
-(https://github.com/Wanjuuuuu/AndroidStudy_2017_2/blob/master/app/src/main/java/com/example/wanjukim/myapplication/week4/NotificationResultActivity.java)
+* [NotificationResultActivity.java](https://github.com/Wanjuuuuu/AndroidStudy_2017_2/blob/master/app/src/main/java/com/example/wanjukim/myapplication/week4/NotificationResultActivity.java)
 
    Notification을 선택했을 때 실행되는 Activity 코드
 
-* [notification_view.xml]
-(https://github.com/Wanjuuuuu/AndroidStudy_2017_2/blob/master/app/src/main/res/layout/notification_view.xml)
+* [notification_view.xml](https://github.com/Wanjuuuuu/AndroidStudy_2017_2/blob/master/app/src/main/res/layout/notification_view.xml)
 
    Notification을 생성하는 버튼이 포함된 layout xml
 
-* [notification_result_view.xml]
-(https://github.com/Wanjuuuuu/AndroidStudy_2017_2/blob/master/app/src/main/res/layout/notification_result_view.xml)
+* [notification_result_view.xml](https://github.com/Wanjuuuuu/AndroidStudy_2017_2/blob/master/app/src/main/res/layout/notification_result_view.xml)
 
    Notification을 눌렀을 때 보이는 layout xml
