@@ -10,7 +10,7 @@
 * <a href="#butter_knife">View binding library, Butter Knife</a>
 * <a href="#Advanced_RecyclerView">Customized RecyclerView Library, Advanced RecyclerView</a>
 * <a href="#mobile_database_realm">Mobile Database, Realm</a>
-* <a href="customized_calendar">Customized Calender</a>
+* <a href="#customized_calendar">Customized Calender</a>
 
 # <a name="custom_dialog">CustomDialog</a>
 
