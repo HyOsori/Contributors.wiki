@@ -8,9 +8,10 @@
 * <a href="#shortcut">Shortcut Key of Android studio</a>
 * <a href="#about_context">About Context</a>
 * <a href="#butter_knife">View binding library, Butter Knife</a>
-* <a href="#Advanced_RecyclerView">Customized RecyclerView Library, Advanced RecyclerView</a>
+* <a href="#advanced_recyclerView">Customized RecyclerView Library, Advanced RecyclerView</a>
 * <a href="#mobile_database_realm">Mobile Database, Realm</a>
 * <a href="#customized_calendar">Customized Calender</a>
+* <a href="#notification_push">Notification Push</a>
 
 # <a name="custom_dialog">CustomDialog</a>
 
@@ -155,7 +156,7 @@
 
     ButterKnife RecyclerView 의 item 이다.
 
-# <a name="Advanced_RecyclerView">Customized RecyclerView Library, Advanced RecyclerView</a>
+# <a name="advanced_recyclerView">Customized RecyclerView Library, Advanced RecyclerView</a>
 
 * [SwipeViewAcitivity.java](https://github.com/Wanjuuuuu/AndroidStudy_2017_2/blob/master/app/src/main/java/com/example/wanjukim/myapplication/week2/SwipeViewAcitivity.java)
 
@@ -236,3 +237,25 @@
 * [ListViewActvity.java](https://github.com/yesb0919/study/blob/master/app/src/main/java/com/example/user/androidstudy/week10/ListViewActvity.java)
 
    List View 을 위한 Activity 코드
+
+# <a name="notification_push">Notification Push</a>
+
+* [NotificationActivity.java]
+(https://github.com/Wanjuuuuu/AndroidStudy_2017_2/blob/master/app/src/main/java/com/example/wanjukim/myapplication/week4/NotificationActivity.java)
+
+   NotificationCompat.Builder와 NotificationManager를 사용하여 Notification Push를 생성하기 위한 Activity 코드
+
+* [NotificationResultActivity.java]
+(https://github.com/Wanjuuuuu/AndroidStudy_2017_2/blob/master/app/src/main/java/com/example/wanjukim/myapplication/week4/NotificationResultActivity.java)
+
+   Notification을 선택했을 때 실행되는 Activity 코드
+
+* [notification_view.xml]
+(https://github.com/Wanjuuuuu/AndroidStudy_2017_2/blob/master/app/src/main/res/layout/notification_view.xml)
+
+   Notification을 생성하는 버튼이 포함된 layout xml
+
+* [notification_result_view.xml]
+(https://github.com/Wanjuuuuu/AndroidStudy_2017_2/blob/master/app/src/main/res/layout/notification_result_view.xml)
+
+   Notification을 눌렀을 때 보이는 layout xml
