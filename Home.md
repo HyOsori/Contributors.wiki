@@ -1,1 +1,1 @@
-Welcome to the Osori-Android wiki!
+Welcome to the Contributors-wiki
