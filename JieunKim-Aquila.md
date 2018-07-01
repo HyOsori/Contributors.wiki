@@ -8,3 +8,7 @@ AquilaOS is UNIX-like operating system intended to be fully POSIX compliant. It 
 ### June, 2018
 * 2018.06.27   
   arrived in Busan! I will try to only build this project today.
+
+### July, 2018
+* 2018.07.01   
+  now I study how to use QEMU with Aquila. I will upload solution at this page if I can.
