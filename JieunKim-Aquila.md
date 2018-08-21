@@ -14,5 +14,5 @@ AquilaOS is UNIX-like operating system intended to be fully POSIX compliant. It 
   now I study how to use QEMU with Aquila. I will upload solution at this page if I can.
 
 ### August, 2018
-* 2018.08.21
+* 2018.08.21  
   please download [my application](https://store.whale.naver.com/detail/gfbmmfkfofkkjoinnfnhchnaoichajdd) ><
