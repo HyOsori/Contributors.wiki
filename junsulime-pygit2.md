@@ -16,7 +16,7 @@ So ... 1, 2 OK.. and 3 (?)
 
 Repository maintainer already solved issue and closed it.
 
-Work holic man... T_T
+Work addicted man... T_T
 
 TODO
 1. Try it a lot. 
